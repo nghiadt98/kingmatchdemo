@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1888551886, guid: 8b6805111e0e5449db491bf28f2479f3, type: 3}
+  m_Name: GadsmeEditorPreferences
+  m_EditorClassIdentifier: Gadsme.Editor.dll::Gadsme.Editor.GadsmeEditorPreferences
+  ApiKey: 
+  Game:
+    id: 
+    name: 
+    account:
+      id: 
+      name: 
+    placements: []
+  AdChannels:
+  - number: 1
+    id: cl3t71x9p1409480iu4bqur2xcu
+    adFormatId: ckbqmlcmy000601jr9h1rgjdq
+  - number: 7
+    id: cl4495vjd4170810iu45n0jqk7c
+    adFormatId: ckbqmjwo5000101jrg1y2a3hf
+  - number: 1
+    id: cl3t74y6h1408780kvyxms0uaf0
+    adFormatId: ckbqmljmx000701jrbmild9ld
+  - number: 3
+    id: cl3vo59y02042280kvy86n0tniy
+    adFormatId: ckbqmjwo5000101jrg1y2a3hf
+  - number: 2
+    id: cl44boyoh4236700iu475lwlt1e
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 1
+    id: cl4ctbalm5462660kvyfujlppiz
+    adFormatId: ckbqmku3l000301jr73tu1vt0
+  - number: 12
+    id: cl4cvsdnl5487790iu4f09y0ag5
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 5
+    id: cl45dl7of4375180iu4pfasp9fx
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 2
+    id: cl3vswgdk2097750kvyltu8ulp2
+    adFormatId: ckbqmljmx000701jrbmild9ld
+  - number: 5
+    id: cl447r9s04110190iu477rcrkqt
+    adFormatId: ckbqmjwo5000101jrg1y2a3hf
+  - number: 3
+    id: cl44bpud74261980kvy3k8dl4uk
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 13
+    id: cl4cvsfcn5503850kvy236mp47o
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 1
+    id: cl4fcsoef6126970iu4hl9rl1r2
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 4
+    id: cl4fed2yu6154330kvyg66eg2ko
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 4
+    id: cl447yfud4147090kvypwbme601
+    adFormatId: ckbqmjwo5000101jrg1y2a3hf
+  - number: 14
+    id: cl4cvkfcm5496130kvyemrt1xzd
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 2
+    id: cl3u6modh1742180iu4gapr8cfx
+    adFormatId: ckbqmjwo5000101jrg1y2a3hf
+  - number: 6
+    id: cl4fed69j6138980iu4mj4k1r9j
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 10
+    id: cl4fedffr6139590iu4hiu1s363
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 7
+    id: cl4fed7p46154640kvyl4yyaxpx
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 11
+    id: cl4fedhk86155240kvy9f46smyd
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 8
+    id: cl4fed9pv6139290iu46uzd665a
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 9
+    id: cl4fedd1p6154940kvyoz42pn0u
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 15
+    id: cl4fedpef6155850kvy5m33g9r1
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 16
+    id: cl4feds3y6140520iu47ve0arpj
+    adFormatId: ckbqmk7h6000201jr92i1ctos
+  - number: 1
+    id: cl4pk6rz5213750itbkotc0lb9
+    adFormatId: ckbqmjwo5000101jrg1y2a3hf
+  - number: 1
+    id: cl8lssh768293230ivakdqv8r4z
+    adFormatId: ckbqmhu0a000001jr82qeei3p
+  - number: 6
+    id: cl8lssmcv8293510ivaec066hou
+    adFormatId: ckbqmhu0a000001jr82qeei3p
+  - number: 3
+    id: cl8lsskll8301180iuq12in77d1
+    adFormatId: ckbqmhu0a000001jr82qeei3p
+  CheckApiKey: 
+  SelectedAdFormatTab: 1
+  SnapTool: 0

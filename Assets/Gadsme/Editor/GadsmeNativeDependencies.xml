@@ -1,0 +1,6 @@
+<dependencies>
+  <androidPackages>
+    <androidPackage spec="com.google.android.gms:play-services-ads-identifier:17.0.0"/>
+    <androidPackage spec="androidx.webkit:webkit:1.12.1"/>
+  </androidPackages>
+</dependencies>
